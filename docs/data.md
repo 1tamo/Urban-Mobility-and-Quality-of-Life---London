@@ -60,8 +60,9 @@ This page explains which data we use, where they come from, how they are process
 ### Event calendar (our own data)
 
 - **File:** `data/events_calendar.csv`, kept in the repository because we make it ourselves.
-- **Columns:** `date`, `venue`, `event_type`, `event_name`, `attendance`, `source_url`.
-- **Status:** started. It is used to explain the busiest days in Part 4.
+- **Columns:** `date`, `venue`, `event_type`, `event_name`, `attendance`, `source_url`, `status` (`played` or `scheduled`).
+- **Content:** 82 West Ham home matches at London Stadium (2023, 2025 to May 2027) from Wikipedia season pages, plus five 2025 events added by the team (Hackney Half Marathon, two London Stadium concerts, the Supertri triathlon, ABBA Voyage anniversary). Most 2023 non-football events are not yet included.
+- **Used in:** Part 4 (busiest days) and Part 6 (match-day alerts).
 
 ### Raw files are not in this repository
 
@@ -69,7 +70,7 @@ Raw files are kept out of the repository because of their size. Download them fr
 
 ## 3. Processing
 
-Six scripts, run in order from the repository root:
+Nine scripts, run in order from the repository root:
 
 ```
 python src/1_clean_numbat.py
@@ -78,6 +79,9 @@ python src/3_clean_footfall.py
 python src/4_make_tables.py
 python src/5_make_figures.py
 python src/6_make_map.py
+python src/7_forecast_models.py
+python src/8_forecast_2027.py
+python src/9_match_day_alerts.py
 ```
 
 | Step | Script | Reads | Writes |
@@ -88,6 +92,11 @@ python src/6_make_map.py
 | 4 | `4_make_tables.py` | the four files above | one table per part (`part0_…` to `part4_…`) |
 | 5 | `5_make_figures.py` | the part tables | six figures in `figures/` |
 | 6 | `6_make_map.py` | `part2_station_trends.csv`, `station_locations.csv`, OpenStreetMap tiles | `figures/part2_map.gif`, `figures/part2_map_2025.png`, `docs/part2_map.html` |
+| 7 | `7_forecast_models.py` | `footfall_daily.csv` | `part5_grid_results.csv`, `part5_baselines.csv`, `part5_best_models.csv` |
+| 8 | `8_forecast_2027.py` | `footfall_daily.csv`, `part5_best_models.csv` | `part5_recursive_check.csv`, `part5_forecast_2026_2027.csv`, `figures/part5_forecast.png` |
+| 9 | `9_match_day_alerts.py` | `footfall_daily.csv`, `events_calendar.csv`, `part5_forecast_2026_2027.csv` | `part6_alerts_history.csv`, `part6_redistribution_test.csv`, `part6_alerts_2026_2027.csv`, `figures/part6_match_day_alerts.png` |
+
+The columns of the Part 5 and Part 6 tables are explained in [`docs/forecasting.md`](forecasting.md).
 
 All tables are written to `data/processed/`, which is not in the repository. Raw files are never changed.
 

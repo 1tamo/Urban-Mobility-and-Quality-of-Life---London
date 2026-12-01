@@ -1,16 +1,88 @@
-date,venue,event_type,event_name,attendance,source_url
-2025-05-18,Hackney Marshes and London Stadium,running,Hackney Half Marathon,25000,https://www.ukrunchat.co.uk/race-day-info-for-the-hackney-half-2025/
-2025-12-30,London Stadium,West Ham United vs. Brighton & Hove Albion,Premier League,62438,https://www.whufc.com/en/news/match-report-or-hammers-pegged-back-twice-in-seagulls-draw
-2025-05-04,London Stadium,West Ham vs Tottenham,Premier League,62468,https://www.whufc.com/en/news/match-report-bowen-target-again-tottenham-draw
-2025-11-30,London Stadium,West Ham United vs. Liverpool,Premier League,62469,https://www.whufc.com/en/news/match-report-or-second-half-goals-send-hammers-to-defeat
-2025-12-29
-2025-02-15,London Stadium,West Ham United vs. Brentford,Premier League,62467,https://www.brentfordfc.com/en/news/match-reports-west-ham-united-0-brentford-1-premier-league-15-02-2025
-2025-06-06,London Stadium,Sam Fender - People Watching Tour,concert,80000,https://www.billboard.com/lists/sam-fender-uk-summer-of-music-london-concert-best-moments/deserving-deep-cuts/
-2025-01-14,London Stadium,West Ham United vs. Fulham,Premier League,62456,https://www.espn.co.uk/football/match/_/gameId/704483/fulham-west-ham-united
-2025-01-18,London Stadium,West Ham United vs. Crystal Palace,Premier League,62469,https://www.espn.co.uk/football/match/_/gameId/704491/crystal-palace-west-ham-united
-2025-03-10,London Stadium,West Ham United vs. Newcastle United,Premier League,62463,https://www.espn.co.uk/football/match/_/gameId/704552/newcastle-united-west-ham-united
-2025-10-20,London Stadium,West Ham United vs. Brentford,Premier League,62452,https://www.whufc.com/en/matches/mens-team/west-ham-united-fc-v-brentford-fc-premier-league-20251020?tab=post-match
-2025-05-27,ABBA Arena,ABBA Voyage 3rd anniversary,relaunch,3000
-2025-06-28,London Stadium ,Iron Maiden - Run For Your Lives,concert,69419,https://touringdata.org/2025/08/27/iron-maiden-run-for-your-lives-tour/
-2025-04-05,London Aquatics Centre and pudding mill station closed,Supertri E World Championship London,Triathlon,1500
-2025-07-07
+date,venue,event_type,event_name,attendance,source_url,status
+2023-01-21,London Stadium,football,West Ham v Everton (Premier League),62470,https://en.wikipedia.org/wiki/2022%E2%80%9323_West_Ham_United_F.C._season,played
+2023-02-11,London Stadium,football,West Ham v Chelsea (Premier League),62471,https://en.wikipedia.org/wiki/2022%E2%80%9323_West_Ham_United_F.C._season,played
+2023-02-25,London Stadium,football,West Ham v Nottingham Forest (Premier League),62469,https://en.wikipedia.org/wiki/2022%E2%80%9323_West_Ham_United_F.C._season,played
+2023-03-12,London Stadium,football,West Ham v Aston Villa (Premier League),62472,https://en.wikipedia.org/wiki/2022%E2%80%9323_West_Ham_United_F.C._season,played
+2023-03-16,London Stadium,football,West Ham v AEK Larnaca (Europa Conference League),40482,https://en.wikipedia.org/wiki/2022%E2%80%9323_West_Ham_United_F.C._season,played
+2023-04-02,London Stadium,football,West Ham v Southampton (Premier League),62465,https://en.wikipedia.org/wiki/2022%E2%80%9323_West_Ham_United_F.C._season,played
+2023-04-05,London Stadium,football,West Ham v Newcastle United (Premier League),62470,https://en.wikipedia.org/wiki/2022%E2%80%9323_West_Ham_United_F.C._season,played
+2023-04-16,London Stadium,football,West Ham v Arsenal (Premier League),62475,https://en.wikipedia.org/wiki/2022%E2%80%9323_West_Ham_United_F.C._season,played
+2023-04-20,London Stadium,football,West Ham v Gent (Europa Conference League),53475,https://en.wikipedia.org/wiki/2022%E2%80%9323_West_Ham_United_F.C._season,played
+2023-04-26,London Stadium,football,West Ham v Liverpool (Premier League),62473,https://en.wikipedia.org/wiki/2022%E2%80%9323_West_Ham_United_F.C._season,played
+2023-05-07,London Stadium,football,West Ham v Manchester United (Premier League),62477,https://en.wikipedia.org/wiki/2022%E2%80%9323_West_Ham_United_F.C._season,played
+2023-05-11,London Stadium,football,West Ham v AZ Alkmaar (Europa Conference League),62471,https://en.wikipedia.org/wiki/2022%E2%80%9323_West_Ham_United_F.C._season,played
+2023-05-21,London Stadium,football,West Ham v Leeds United (Premier League),62478,https://en.wikipedia.org/wiki/2022%E2%80%9323_West_Ham_United_F.C._season,played
+2023-08-20,London Stadium,football,West Ham v Chelsea (Premier League),62470,https://en.wikipedia.org/wiki/2023%E2%80%9324_West_Ham_United_F.C._season,played
+2023-09-16,London Stadium,football,West Ham v Manchester City (Premier League),62475,https://en.wikipedia.org/wiki/2023%E2%80%9324_West_Ham_United_F.C._season,played
+2023-09-21,London Stadium,football,West Ham v TSC Backa Topola (Europa League),41374,https://en.wikipedia.org/wiki/2023%E2%80%9324_West_Ham_United_F.C._season,played
+2023-09-30,London Stadium,football,West Ham v Sheffield United (Premier League),62459,https://en.wikipedia.org/wiki/2023%E2%80%9324_West_Ham_United_F.C._season,played
+2023-10-08,London Stadium,football,West Ham v Newcastle United (Premier League),62473,https://en.wikipedia.org/wiki/2023%E2%80%9324_West_Ham_United_F.C._season,played
+2023-10-29,London Stadium,football,West Ham v Everton (Premier League),62469,https://en.wikipedia.org/wiki/2023%E2%80%9324_West_Ham_United_F.C._season,played
+2023-11-01,London Stadium,football,West Ham v Arsenal (EFL Cup),62154,https://en.wikipedia.org/wiki/2023%E2%80%9324_West_Ham_United_F.C._season,played
+2023-11-09,London Stadium,football,West Ham v Olympiacos (Europa League),55811,https://en.wikipedia.org/wiki/2023%E2%80%9324_West_Ham_United_F.C._season,played
+2023-11-12,London Stadium,football,West Ham v Nottingham Forest (Premier League),62470,https://en.wikipedia.org/wiki/2023%E2%80%9324_West_Ham_United_F.C._season,played
+2023-12-03,London Stadium,football,West Ham v Crystal Palace (Premier League),62459,https://en.wikipedia.org/wiki/2023%E2%80%9324_West_Ham_United_F.C._season,played
+2023-12-14,London Stadium,football,West Ham v SC Freiburg (Europa League),48876,https://en.wikipedia.org/wiki/2023%E2%80%9324_West_Ham_United_F.C._season,played
+2023-12-17,London Stadium,football,West Ham v Wolverhampton Wanderers (Premier League),62455,https://en.wikipedia.org/wiki/2023%E2%80%9324_West_Ham_United_F.C._season,played
+2023-12-23,London Stadium,football,West Ham v Manchester United (Premier League),62472,https://en.wikipedia.org/wiki/2023%E2%80%9324_West_Ham_United_F.C._season,played
+2025-01-14,London Stadium,football,West Ham v Fulham (Premier League),62456,https://www.espn.co.uk/football/match/_/gameId/704483/fulham-west-ham-united,played
+2025-01-18,London Stadium,football,West Ham v Crystal Palace (Premier League),62469,https://www.espn.co.uk/football/match/_/gameId/704491/crystal-palace-west-ham-united,played
+2025-02-15,London Stadium,football,West Ham v Brentford (Premier League),62467,https://www.brentfordfc.com/en/news/match-reports-west-ham-united-0-brentford-1-premier-league-15-02-2025,played
+2025-02-27,London Stadium,football,West Ham v Leicester City (Premier League),62455,https://en.wikipedia.org/wiki/2024%E2%80%9325_West_Ham_United_F.C._season,played
+2025-03-10,London Stadium,football,West Ham v Newcastle United (Premier League),62463,https://www.espn.co.uk/football/match/_/gameId/704552/newcastle-united-west-ham-united,played
+2025-04-05,London Stadium,football,West Ham v Bournemouth (Premier League),62459,https://en.wikipedia.org/wiki/2024%E2%80%9325_West_Ham_United_F.C._season,played
+2025-04-05,London Aquatics Centre and pudding mill station closed,triathlon,Supertri E World Championship London,1500,,played
+2025-04-19,London Stadium,football,West Ham v Southampton (Premier League),62461,https://en.wikipedia.org/wiki/2024%E2%80%9325_West_Ham_United_F.C._season,played
+2025-05-04,London Stadium,football,West Ham v Tottenham (Premier League),62468,https://www.whufc.com/en/news/match-report-bowen-target-again-tottenham-draw,played
+2025-05-18,London Stadium,football,West Ham home match (Premier League),62466,https://en.wikipedia.org/wiki/2024%E2%80%9325_West_Ham_United_F.C._season,played
+2025-05-18,Hackney Marshes and London Stadium,running,Hackney Half Marathon,25000,https://www.ukrunchat.co.uk/race-day-info-for-the-hackney-half-2025/,played
+2025-05-27,ABBA Arena,relaunch,ABBA Voyage 3rd anniversary,3000,,played
+2025-06-06,London Stadium,concert,Sam Fender - People Watching Tour,80000,https://www.billboard.com/lists/sam-fender-uk-summer-of-music-london-concert-best-moments/deserving-deep-cuts/,played
+2025-06-28,London Stadium,concert,Iron Maiden - Run For Your Lives,69419,https://touringdata.org/2025/08/27/iron-maiden-run-for-your-lives-tour/,played
+2025-08-22,London Stadium,football,West Ham v Chelsea (Premier League),62462,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2025-09-13,London Stadium,football,West Ham v Tottenham Hotspur (Premier League),62459,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2025-09-20,London Stadium,football,West Ham v Crystal Palace (Premier League),62455,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2025-10-20,London Stadium,football,West Ham v Brentford (Premier League),62452,https://www.whufc.com/en/matches/mens-team/west-ham-united-fc-v-brentford-fc-premier-league-20251020?tab=post-match,played
+2025-11-02,London Stadium,football,West Ham v Newcastle United (Premier League),62441,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2025-11-08,London Stadium,football,West Ham v Burnley (Premier League),62449,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2025-11-30,London Stadium,football,West Ham v Liverpool (Premier League),62469,https://www.whufc.com/en/news/match-report-or-second-half-goals-send-hammers-to-defeat,played
+2025-12-14,London Stadium,football,West Ham home match (Premier League),62447,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2025-12-27,London Stadium,football,West Ham home match (Premier League),62464,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2025-12-30,London Stadium,football,West Ham v Brighton & Hove Albion (Premier League),62438,https://www.whufc.com/en/news/match-report-or-hammers-pegged-back-twice-in-seagulls-draw,played
+2026-01-06,London Stadium,football,West Ham home match (Premier League),62429,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2026-01-11,London Stadium,football,West Ham v Queens Park Rangers (FA Cup),58669,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2026-01-24,London Stadium,football,West Ham home match (Premier League),62456,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2026-02-10,London Stadium,football,West Ham v Manchester United (Premier League),62473,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2026-02-21,London Stadium,football,West Ham home match (Premier League),62437,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2026-03-09,London Stadium,football,West Ham v Brentford (FA Cup),48570,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2026-03-14,London Stadium,football,West Ham home match (Premier League),62459,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2026-04-05,London Stadium,football,West Ham v Leeds United (FA Cup),62260,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2026-04-10,London Stadium,football,West Ham v Wolverhampton Wanderers (Premier League),62457,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2026-04-25,London Stadium,football,West Ham home match (Premier League),62454,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2026-05-10,London Stadium,football,West Ham home match (Premier League),60429,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2026-05-24,London Stadium,football,West Ham v Leeds United (Premier League),62471,https://en.wikipedia.org/wiki/2025%E2%80%9326_West_Ham_United_F.C._season,played
+2026-08-08,London Stadium,football,West Ham v Portsmouth (EFL Cup),53369,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,played
+2026-08-22,London Stadium,football,West Ham v Charlton Athletic (Championship),62264,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,played
+2026-09-01,London Stadium,football,West Ham v Wolverhampton Wanderers (Championship),59113,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,played
+2026-09-05,London Stadium,football,West Ham v Derby County (Championship),61180,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,played
+2026-09-11,London Stadium,football,West Ham v Wrexham (Championship),59712,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,played
+2026-09-15,London Stadium,football,West Ham v Fulham (EFL Cup),,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,played
+2026-10-09,London Stadium,football,West Ham home match (Championship),62140,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,played
+2026-10-24,London Stadium,football,West Ham home match (Championship),62250,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,played
+2026-10-31,London Stadium,football,West Ham v West Bromwich Albion (Championship),61125,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,played
+2026-11-21,London Stadium,football,West Ham home match (Championship),60525,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,played
+2026-11-28,London Stadium,football,West Ham home match (Championship),,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,scheduled
+2026-12-08,London Stadium,football,West Ham home match (Championship),,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,scheduled
+2026-12-12,London Stadium,football,West Ham home match (Championship),,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,scheduled
+2026-12-26,London Stadium,football,West Ham home match (Championship),,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,scheduled
+2027-01-15,London Stadium,football,West Ham home match (Championship),,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,scheduled
+2027-01-27,London Stadium,football,West Ham home match (Championship),,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,scheduled
+2027-01-30,London Stadium,football,West Ham home match (Championship),,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,scheduled
+2027-02-16,London Stadium,football,West Ham home match (Championship),,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,scheduled
+2027-02-20,London Stadium,football,West Ham home match (Championship),,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,scheduled
+2027-03-06,London Stadium,football,West Ham home match (Championship),,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,scheduled
+2027-03-17,London Stadium,football,West Ham home match (Championship),,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,scheduled
+2027-04-03,London Stadium,football,West Ham home match (Championship),,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,scheduled
+2027-04-06,London Stadium,football,West Ham home match (Championship),,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,scheduled
+2027-04-17,London Stadium,football,West Ham home match (Championship),,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,scheduled
+2027-05-01,London Stadium,football,West Ham home match (Championship),,https://en.wikipedia.org/wiki/2026%E2%80%9327_West_Ham_United_F.C._season,scheduled

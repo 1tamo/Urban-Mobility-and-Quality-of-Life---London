@@ -3,8 +3,8 @@
 **Project:** When Does Concentration Become Pressure? Urban Mobility and Quality of Life in London
 
 **Status:** Main case selected (Stratford); analysis in progress
-**Version:** 0.3
-**Draft Date:** 22 November 2026
+**Version:** 0.4
+**Draft Date:** 2 December 2026
 **Initial Document Author:** 1tamo
 
 ---
@@ -95,7 +95,7 @@ If time allows, a short before-and-after comparison of Camden Town against nearb
 
 ## 5. Data and Methods
 
-The analysis is organised as a four-part story. Each part answers one question with one main figure.
+The analysis is organised as a story in seven parts (0–6). Each part answers one question with one main figure.
 
 | Part | Question | Data | Main figure | Hypothesis |
 |---|---|---|---|---|
@@ -104,6 +104,8 @@ The analysis is organised as a four-part story. Each part answers one question w
 | 2. Everyday pressure | Is pressure rising across the five stations? | NUMBAT typical-day outputs 2018–2025 | Heatmap: station × year, one panel each for weekday, Saturday and Sunday | H1, H2 |
 | 3. Travel experience | What does that pressure feel like on board? | NUMBAT 2025 link loads and frequencies; TfL rolling stock data; crowding valuation (Yap, Wong & Cats, 2023) | Peak vs off-peak perceived journey time by line | H2 |
 | 4. Redistribution | On event days, where does the pressure go? | TfL Network Demand station footfall (daily); event calendar | Daily demand relative to each station's median, event days marked | H3, H4 |
+| 5. Forecasting | Can past days predict the next ones? | Station footfall (daily), 2023, 2025–2026 | Real footfall and forecast to the end of 2027, per station | Context |
+| 6. Match-day alerts | Which stations come under pressure on match days, and does pressure move to nearby stations? | Station footfall (daily); event calendar | Ratio to usual on every event day, against four alert levels | H3, H4 |
 
 ### 5.1 Pressure index (Part 4)
 
@@ -121,7 +123,25 @@ Both the relative increase (index) and the absolute increase (extra passengers) 
 
 Standing density = (average passengers per train − seats) ÷ standing area, set to zero when seats are not full. Passengers per train are calculated per hour, because 15-minute values jump with the timing of trains (see `docs/data.md`, section 3). The 0.42 coefficient comes from Yap, Wong & Cats (2023), estimated from 20,970 observed route choices on the Central and Victoria lines in June 2022 (t = 2.21). Observed standing densities in that study did not exceed 3 per m², so the Elizabeth line value (3.24) is a slight extrapolation. As a sensitivity check, Part 3 also reports results with 0.22 (the average of pre-2020 studies quoted in the same paper) and with the approximate 95% interval of 0.42 (0.05–0.79).
 
-### 5.3 Optional scenario
+### 5.3 Forecasting (Part 5)
+
+- **Task:** one model per station. Input: entries + exits on the last *W* days. Output: the next day.
+- **Data split by date:** training 2023 and 2025; validation 1 January–30 June 2026; test 1 July–14 November 2026, used once. No random split, so no model learns from later days.
+- **Pre-processing:** each station scaled to 0–1 with its training days only; days below 25% of the station's normal level are treated as closures (missing).
+- **Models and grid search:** RNN, LSTM and GRU; window 5/7/14 days, 8/16/32 hidden units, learning rate 0.001/0.003/0.01, 1 or 2 layers (162 settings per station); early stopping on validation MSE. The setting with the lowest validation MSE is kept.
+- **Evaluation:** MSE, RMSE, MAE and MAPE in real passengers, compared with "yesterday" and "same day last week".
+- **Beyond one day:** each forecast is fed back in as input. How fast errors grow is measured on the test period. Forecasts to the end of 2027 repeat recent weekly patterns and do not include events, holidays or growth.
+
+Details and results: [`forecasting.md`](forecasting.md).
+
+### 5.4 Match-day alerts and the redistribution test (Part 6)
+
+- **Ratio to usual:** footfall ÷ median of the same weekday over the previous 8 weeks (earlier days only). Part 4 instead uses the median of the whole year, which is fine for describing 2025 but would use later days in a forecast.
+- **Alert levels:** green below 1.2, yellow 1.2–1.5, orange 1.5–2.0 (pressure day), red 2.0 or more. Analytical choices, not safety limits.
+- **Redistribution test (H3):** on an event day, supported if at least one nearby station's ratio is higher than Stratford's. Reported with Stratford's share of extra passengers, because a small station rises faster as a ratio. This test cannot separate redistribution from stations simply being close to the stadium (H4 would need days when Stratford was restricted).
+- **Future match days:** expected ratio = each station's median ratio on 2026 match days.
+
+### 5.5 Optional scenario
 
 If time allows, a simple, clearly labelled scenario: if one station's event-day excess demand were redistributed to the others in proportion to their normal share, which stations would pass the thresholds in 5.1? This is a what-if calculation, not a forecast.
 
@@ -133,6 +153,9 @@ If time allows, a simple, clearly labelled scenario: if one station's event-day 
 - **Association does not establish causation.** The timeline in 4.1 shows coincidence in time, not cause.
 - **2020 and 2021 show much lower demand than other years**; trends are compared with 2019.
 - Evidence on residents' wider quality of life is mostly qualitative or not specific to Stratford, and is used as supporting context only.
+- **The data are not equally fair to everyone.** Tap counts miss some people (e.g. children under 11 travelling free), small stations have more missing days, and forecasts are less accurate there. See [`data_fairness.md`](data_fairness.md).
+
+What has and has not been studied before, for each hypothesis, is in [`literature_review.md`](literature_review.md).
 
 ## 7. Expected Outcomes
 
@@ -145,8 +168,15 @@ Done (22 November 2026):
 - The Part 2 heatmap uses whole-day totals, compared with 2019. Tables by time band are also available.
 - NUMBAT 2016–2017 are not used: 2018–2025 already cover the years before and after 2020–2021.
 
+Done (2 December 2026):
+- Event calendar: 82 West Ham home matches (2023 to May 2027) checked against footfall, plus five 2025 events added by the team.
+- Forecasting models (Part 5), match-day alerts and redistribution test (Part 6), literature review and data fairness section.
+
 Still open:
-- Build and verify the event calendar (date, venue, event type, attendance), so the busiest days in Part 4 can be matched to events.
+- Add other events, especially in 2023 (concerts, baseball, athletics), and complete the two calendar rows that only have a date.
+- Add "event tomorrow" as a model input, so alerts can be predicted by the model.
+- Separate redistribution from proximity, e.g. by finding match days when Stratford was restricted or closed.
+- Check the two match days (13 September and 2 November 2025) when the small stations were unusually quiet.
 - Find out why Pudding Mill Lane demand jumps from 2022 in NUMBAT (real change, or a change in how TfL models the station?).
 - Verify the Elizabeth line standing area, currently estimated from published standing capacity.
 
@@ -160,6 +190,7 @@ Substantive changes are also recorded in the Git history.
 | 0.1 (GitHub) | 2026-11-16 | Added to the repository |
 | 0.2 | 2026-11-17 | Added candidate case: Camden High Street pedestrianisation |
 | 0.3 | 2026-11-22 | Stratford selected as main case; Camden set aside; analysis organised as a four-part story; pressure index and perceived time defined; first results for all four parts |
+| 0.4 | 2026-12-02 | Added Part 5 (RNN/LSTM/GRU forecasting) and Part 6 (match-day alerts, redistribution test); event calendar completed for football; links to literature review and data fairness |
 
 ---
 

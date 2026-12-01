@@ -20,7 +20,7 @@ data/
    python -m pip install -r requirements.txt
    ```
    Next time, only the `source` line is needed.
-3. Run the six scripts in order from the repository root:
+3. Run the nine scripts in order from the repository root:
    ```
    python src/1_clean_numbat.py
    python src/2_clean_entry_exit.py
@@ -28,8 +28,11 @@ data/
    python src/4_make_tables.py
    python src/5_make_figures.py
    python src/6_make_map.py
+   python src/7_forecast_models.py
+   python src/8_forecast_2027.py
+   python src/9_match_day_alerts.py
    ```
-   Step 6 needs internet the first time, to download the background map.
+   Step 6 needs internet the first time, to download the background map. Step 7 trains 810 small neural networks and takes about 20–40 minutes.
 
 ## Adding a new dataset
 
